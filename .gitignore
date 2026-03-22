@@ -1,0 +1,11 @@
+venv/
+downloads/
+cache/
+__pycache__/
+*.session
+*.session-journal
+.env
+*.mp3
+*.mp4
+*.m4a
+*.webm
