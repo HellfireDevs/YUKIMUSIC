@@ -136,12 +136,13 @@ async def stream(
                 img = await get_thumb(vidid)
                 button = stream_markup_timer(_, chat_id, "00:00", duration_min)
                 
-                # 🔥 HACK IN ACTION: Default Hydrogram + Premium API Buttons (Added Spoiler)
+                # 🔥 HACK IN ACTION: Default Hydrogram + Premium API Buttons (Added Spoiler & parse_mode HTML)
                 run = await app.send_photo(
                     original_chat_id,
                     photo=img,
                     caption=_["stream_1"].format(f"https://t.me/{app.username}?start=info_{vidid}", title[:23], duration_min, user_name),
-                    has_spoiler=True
+                    has_spoiler=True,
+                    parse_mode="html"
                 )
                 await inject_premium_markup(original_chat_id, run.id, button)
                 
@@ -155,8 +156,15 @@ async def stream(
             car = os.linesep.join(msg.split(os.linesep)[:17]) if lines >= 17 else msg
             carbon = await Carbon.generate(car, randint(100, 10000000))
             upl = close_markup(_)
-            # Added Spoiler to Playlist Carbon as well
-            return await app.send_photo(original_chat_id, photo=carbon, caption=_["play_21"].format(position, link), reply_markup=upl, has_spoiler=True)
+            # Added Spoiler and parse_mode HTML to Playlist Carbon as well
+            return await app.send_photo(
+                original_chat_id, 
+                photo=carbon, 
+                caption=_["play_21"].format(position, link), 
+                reply_markup=upl, 
+                has_spoiler=True,
+                parse_mode="html"
+            )
 
     # --- 2. YOUTUBE SINGLE LOGIC ---
     elif streamtype == "youtube":
@@ -191,6 +199,7 @@ async def stream(
             run_msg = await app.send_message(
                 chat_id=original_chat_id,
                 text=_["queue_4"].format(position, title[:27], duration_min, user_name),
+                parse_mode="html"
             )
             await inject_premium_markup(original_chat_id, run_msg.id, button)
         else:
@@ -202,12 +211,13 @@ async def stream(
             img = await get_thumb(vidid)
             button = stream_markup_timer(_, chat_id, "00:00", duration_min)
             
-            # 🔥 HACK IN ACTION: Default Hydrogram + Premium API Buttons (Added Spoiler)
+            # 🔥 HACK IN ACTION: Default Hydrogram + Premium API Buttons (Added Spoiler & parse_mode HTML)
             run = await app.send_photo(
                 original_chat_id,
                 photo=img,
                 caption=_["stream_1"].format(f"https://t.me/{app.username}?start=info_{vidid}", title[:23], duration_min, user_name),
-                has_spoiler=True
+                has_spoiler=True,
+                parse_mode="html"
             )
             await inject_premium_markup(original_chat_id, run.id, button)
             
@@ -225,7 +235,9 @@ async def stream(
             button = aq_markup(_, chat_id)
             
             run_msg = await app.send_message(
-                chat_id=original_chat_id, text=_["queue_4"].format(position, title[:27], duration_min, user_name)
+                chat_id=original_chat_id, 
+                text=_["queue_4"].format(position, title[:27], duration_min, user_name),
+                parse_mode="html"
             )
             await inject_premium_markup(original_chat_id, run_msg.id, button)
         else:
@@ -236,12 +248,13 @@ async def stream(
             
             button = stream_markup_timer(_, chat_id, "00:00", duration_min)
             
-            # 🔥 HACK IN ACTION: Default Hydrogram + Premium API Buttons (Added Spoiler)
+            # 🔥 HACK IN ACTION: Default Hydrogram + Premium API Buttons (Added Spoiler & parse_mode HTML)
             run = await app.send_photo(
                 original_chat_id,
                 photo=config.SOUNCLOUD_IMG_URL,
                 caption=_["stream_1"].format(config.SUPPORT_CHAT, title[:23], duration_min, user_name),
-                has_spoiler=True
+                has_spoiler=True,
+                parse_mode="html"
             )
             await inject_premium_markup(original_chat_id, run.id, button)
             
@@ -261,7 +274,9 @@ async def stream(
             button = aq_markup(_, chat_id)
             
             run_msg = await app.send_message(
-                chat_id=original_chat_id, text=_["queue_4"].format(position, title[:27], duration_min, user_name)
+                chat_id=original_chat_id, 
+                text=_["queue_4"].format(position, title[:27], duration_min, user_name),
+                parse_mode="html"
             )
             await inject_premium_markup(original_chat_id, run_msg.id, button)
         else:
@@ -274,12 +289,13 @@ async def stream(
                 
             button = stream_markup_timer(_, chat_id, "00:00", duration_min)
             
-            # 🔥 HACK IN ACTION: Default Hydrogram + Premium API Buttons (Added Spoiler)
+            # 🔥 HACK IN ACTION: Default Hydrogram + Premium API Buttons (Added Spoiler & parse_mode HTML)
             run = await app.send_photo(
                 original_chat_id,
                 photo=config.TELEGRAM_VIDEO_URL if video else config.TELEGRAM_AUDIO_URL,
                 caption=_["stream_1"].format(link, title[:23], duration_min, user_name),
-                has_spoiler=True
+                has_spoiler=True,
+                parse_mode="html"
             )
             await inject_premium_markup(original_chat_id, run.id, button)
             
@@ -300,7 +316,9 @@ async def stream(
             button = aq_markup(_, chat_id)
             
             run_msg = await app.send_message(
-                chat_id=original_chat_id, text=_["queue_4"].format(position, title[:27], duration_min, user_name)
+                chat_id=original_chat_id, 
+                text=_["queue_4"].format(position, title[:27], duration_min, user_name),
+                parse_mode="html"
             )
             await inject_premium_markup(original_chat_id, run_msg.id, button)
         else:
@@ -315,12 +333,13 @@ async def stream(
             img = await get_thumb(vidid)
             button = stream_markup(_, chat_id)
             
-            # 🔥 HACK IN ACTION: Default Hydrogram + Premium API Buttons (Added Spoiler)
+            # 🔥 HACK IN ACTION: Default Hydrogram + Premium API Buttons (Added Spoiler & parse_mode HTML)
             run = await app.send_photo(
                 original_chat_id,
                 photo=img,
                 caption=_["stream_1"].format(f"https://t.me/{app.username}?start=info_{vidid}", title[:23], duration_min, user_name),
-                has_spoiler=True
+                has_spoiler=True,
+                parse_mode="html"
             )
             await inject_premium_markup(original_chat_id, run.id, button)
             
@@ -337,7 +356,10 @@ async def stream(
             position = len(db.get(chat_id)) - 1
             button = aq_markup(_, chat_id)
             
-            await mystic.edit_text(text=_["queue_4"].format(position, title[:27], duration_min, user_name))
+            await mystic.edit_text(
+                text=_["queue_4"].format(position, title[:27], duration_min, user_name),
+                parse_mode="html"
+            )
             await inject_premium_markup(original_chat_id, mystic.id, button)
         else:
             if not forceplay:
@@ -347,16 +369,17 @@ async def stream(
             
             button = stream_markup(_, chat_id)
             
-            # 🔥 HACK IN ACTION: Default Hydrogram + Premium API Buttons (Added Spoiler)
+            # 🔥 HACK IN ACTION: Default Hydrogram + Premium API Buttons (Added Spoiler & parse_mode HTML)
             run = await app.send_photo(
                 original_chat_id,
                 photo=config.STREAM_IMG_URL,
                 caption=_["stream_2"].format(user_name),
-                has_spoiler=True
+                has_spoiler=True,
+                parse_mode="html"
             )
             await inject_premium_markup(original_chat_id, run.id, button)
             
             db[chat_id][0]["mystic"] = run
             db[chat_id][0]["markup"] = "tg"
             await mystic.delete()
-            
+                                                               
