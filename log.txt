@@ -2852,3 +2852,72 @@ ImportError: cannot import name 'app' from 'YUKIMUSIC.core.bot' (/home/ubuntu/AN
 [22-Mar-26 14:00:57 - INFO] - root - Stop signal received (SIGINT). Exiting...
 [22-Mar-26 14:00:57 - INFO] - YUKIMUSIC.core.userbot - Stopping Assistants...
 [22-Mar-26 14:00:57 - INFO] - YUKIMUSIC - 𝗦𝗧𝗢𝗣 𝐒 𝛖 𝐝 ֟፝ᥱ 𝛆 𝛒 </𝟑 𝗠𝗨𝗦𝗜𝗖🎻 𝗕𝗢𝗧..
+[27-Mar-26 04:34:29 - INFO] - YUKIMUSIC.core.mongo - Connecting to your Mongo Database...
+[27-Mar-26 04:34:29 - INFO] - YUKIMUSIC.core.mongo - Connected to your Mongo Database.
+[27-Mar-26 04:34:29 - INFO] - pyrogram.crypto.aes - Using TgCrypto
+[27-Mar-26 04:34:29 - INFO] - YUKIMUSIC.core.dir - Directories Updated.
+[27-Mar-26 04:34:29 - INFO] - YUKIMUSIC.core.git - Git Client Found [VPS DEPLOYER]
+[27-Mar-26 04:34:29 - INFO] - YUKIMUSIC.misc - 𝗗𝗔𝗧𝗔𝗕𝗔𝗦𝗘 𝗟𝗢𝗔𝗗 𝗕𝗔𝗕𝗬🍫........
+[27-Mar-26 04:34:29 - INFO] - YUKIMUSIC.core.bot - Starting Bot...
+[27-Mar-26 04:34:31 - INFO] - YUKIMUSIC.misc - 𝗦𝗨𝗗𝗢 𝗨𝗦𝗘𝗥 𝗗𝗢𝗡𝗘✨🎋.
+[27-Mar-26 04:34:38 - INFO] - YUKIMUSIC.core.bot - Music Bot Started as Lomdu 
+[27-Mar-26 04:37:26 - INFO] - YUKIMUSIC.core.mongo - Connecting to your Mongo Database...
+[27-Mar-26 04:37:26 - INFO] - YUKIMUSIC.core.mongo - Connected to your Mongo Database.
+[27-Mar-26 04:37:27 - INFO] - pyrogram.crypto.aes - Using TgCrypto
+[27-Mar-26 04:37:27 - INFO] - YUKIMUSIC.core.dir - Directories Updated.
+[27-Mar-26 04:37:27 - INFO] - YUKIMUSIC.core.git - Git Client Found [VPS DEPLOYER]
+[27-Mar-26 04:37:27 - INFO] - YUKIMUSIC.misc - 𝗗𝗔𝗧𝗔𝗕𝗔𝗦𝗘 𝗟𝗢𝗔𝗗 𝗕𝗔𝗕𝗬🍫........
+[27-Mar-26 04:37:27 - INFO] - YUKIMUSIC.core.bot - Starting Bot...
+[27-Mar-26 04:37:29 - INFO] - YUKIMUSIC.misc - 𝗦𝗨𝗗𝗢 𝗨𝗦𝗘𝗥 𝗗𝗢𝗡𝗘✨🎋.
+[27-Mar-26 04:37:35 - INFO] - YUKIMUSIC.core.bot - Music Bot Started as Lomdu 
+[27-Mar-26 04:39:33 - INFO] - YUKIMUSIC.core.mongo - Connecting to your Mongo Database...
+[27-Mar-26 04:39:33 - INFO] - YUKIMUSIC.core.mongo - Connected to your Mongo Database.
+[27-Mar-26 04:39:35 - INFO] - pyrogram.crypto.aes - Using TgCrypto
+[27-Mar-26 04:39:35 - INFO] - YUKIMUSIC.core.dir - Directories Updated.
+[27-Mar-26 04:39:35 - INFO] - YUKIMUSIC.core.git - Git Client Found [VPS DEPLOYER]
+[27-Mar-26 04:39:35 - INFO] - YUKIMUSIC.misc - 𝗗𝗔𝗧𝗔𝗕𝗔𝗦𝗘 𝗟𝗢𝗔𝗗 𝗕𝗔𝗕𝗬🍫........
+[27-Mar-26 04:39:35 - INFO] - YUKIMUSIC.core.bot - Starting Bot...
+[27-Mar-26 04:39:38 - INFO] - YUKIMUSIC.misc - 𝗦𝗨𝗗𝗢 𝗨𝗦𝗘𝗥 𝗗𝗢𝗡𝗘✨🎋.
+[27-Mar-26 04:39:45 - INFO] - YUKIMUSIC.core.bot - Music Bot Started as Lomdu 
+[27-Mar-26 04:39:46 - INFO] - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+[27-Mar-26 04:39:46 - INFO] - apscheduler.scheduler - Added job "start_nightmode" to job store "default"
+[27-Mar-26 04:39:46 - INFO] - apscheduler.scheduler - Scheduler started
+[27-Mar-26 04:39:46 - INFO] - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+[27-Mar-26 04:39:46 - INFO] - apscheduler.scheduler - Added job "close_nightmode" to job store "default"
+[27-Mar-26 04:39:46 - INFO] - apscheduler.scheduler - Scheduler started
+[27-Mar-26 04:39:46 - INFO] - pikepdf._core - pikepdf C++ to Python logger bridge initialized
+[27-Mar-26 04:39:47 - INFO] - YUKIMUSIC.plugins - 𝐀𝐥𝐥 𝐅𝐞𝐚𝐭𝐮𝐫𝐞𝐬 𝐋𝐨𝐚𝐝𝐞𝐝 𝐁𝐚𝐛𝐲🥳...
+[27-Mar-26 04:39:47 - INFO] - YUKIMUSIC.core.userbot - Starting Assistants...
+[27-Mar-26 04:39:49 - INFO] - YUKIMUSIC.core.userbot - Assistant Started as <a href=tg://user?id=8478260235>Kalu don</a>
+[27-Mar-26 04:39:49 - INFO] - YUKIMUSIC.core.call - Starting PyTgCalls Client...
+
+[27-Mar-26 04:40:02 - INFO] - YUKIMUSIC - ╔═════ஜ۩۞۩ஜ════╗
+  ☠︎︎𝗠𝗔𝗗𝗘 𝗕𝗬 𝐒 𝛖 𝐝 ֟፝ᥱ 𝛆 𝛒 </𝟑
+╚═════ஜ۩۞۩ஜ════╝
+[27-Mar-26 04:44:34 - ERROR] - hydrogram.dispatcher - 'dict' object has no attribute 'write'
+Traceback (most recent call last):
+  File "/home/ubuntu/YUKIMUSIC/venv/lib/python3.11/site-packages/hydrogram/dispatcher.py", line 236, in _handle_update
+    await self._execute_callback(handler, parsed_update)
+  File "/home/ubuntu/YUKIMUSIC/venv/lib/python3.11/site-packages/hydrogram/dispatcher.py", line 264, in _execute_callback
+    await handler.callback(self.client, *args)
+  File "/home/ubuntu/YUKIMUSIC/venv/lib/python3.11/site-packages/hydrogram/handlers/message_handler.py", line 170, in resolve_future_or_callback
+    await self.original_callback(client, message, *args)
+  File "/home/ubuntu/YUKIMUSIC/YUKIMUSIC/utils/decorators/admins.py", line 113, in wrapper
+    return await mystic(client, message, _, chat_id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/YUKIMUSIC/YUKIMUSIC/plugins/admins/skip.py", line 152, in skip
+    run = await message.reply_photo(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/YUKIMUSIC/venv/lib/python3.11/site-packages/hydrogram/types/messages_and_media/message.py", line 2359, in reply_photo
+    return await self._client.send_photo(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/YUKIMUSIC/venv/lib/python3.11/site-packages/hydrogram/methods/messages/send_photo.py", line 191, in send_photo
+    reply_markup=await reply_markup.write(self) if reply_markup else None,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/YUKIMUSIC/venv/lib/python3.11/site-packages/hydrogram/types/bots_and_keyboards/inline_keyboard_markup.py", line 53, in write
+    buttons = [await b.write(client) for b in r]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/YUKIMUSIC/venv/lib/python3.11/site-packages/hydrogram/types/bots_and_keyboards/inline_keyboard_markup.py", line 53, in <listcomp>
+    buttons = [await b.write(client) for b in r]
+                     ^^^^^^^
+AttributeError: 'dict' object has no attribute 'write'
