@@ -5,7 +5,8 @@ import aiohttp  # 🔥 ADDED FOR API INJECTION
 from random import randint
 from typing import Union
 
-from hydrogram.types import InlineKeyboardMarkup  # 🔥 Hydrogram se Hydrogram kar diya
+from hydrogram.types import InlineKeyboardMarkup
+from hydrogram import enums  # 🔥 Hydrogram se Hydrogram kar diya
 
 import config
 from YUKIMUSIC import Carbon, YouTube, app
@@ -142,7 +143,7 @@ async def stream(
                     photo=img,
                     caption=_["stream_1"].format(f"https://t.me/{app.username}?start=info_{vidid}", title[:23], duration_min, user_name),
                     has_spoiler=True,
-                    parse_mode="html"
+                    parse_mode=enums.ParseMode.HTML
                 )
                 await inject_premium_markup(original_chat_id, run.id, button)
                 
@@ -163,7 +164,7 @@ async def stream(
                 caption=_["play_21"].format(position, link), 
                 reply_markup=upl, 
                 has_spoiler=True,
-                parse_mode="html"
+                parse_mode=enums.ParseMode.HTML
             )
 
     # --- 2. YOUTUBE SINGLE LOGIC ---
@@ -199,7 +200,7 @@ async def stream(
             run_msg = await app.send_message(
                 chat_id=original_chat_id,
                 text=_["queue_4"].format(position, title[:27], duration_min, user_name),
-                parse_mode="html"
+                parse_mode=enums.ParseMode.HTML
             )
             await inject_premium_markup(original_chat_id, run_msg.id, button)
         else:
@@ -217,7 +218,7 @@ async def stream(
                 photo=img,
                 caption=_["stream_1"].format(f"https://t.me/{app.username}?start=info_{vidid}", title[:23], duration_min, user_name),
                 has_spoiler=True,
-                parse_mode="html"
+                parse_mode=enums.ParseMode.HTML
             )
             await inject_premium_markup(original_chat_id, run.id, button)
             
@@ -237,7 +238,7 @@ async def stream(
             run_msg = await app.send_message(
                 chat_id=original_chat_id, 
                 text=_["queue_4"].format(position, title[:27], duration_min, user_name),
-                parse_mode="html"
+                parse_mode=enums.ParseMode.HTML
             )
             await inject_premium_markup(original_chat_id, run_msg.id, button)
         else:
@@ -254,7 +255,7 @@ async def stream(
                 photo=config.SOUNCLOUD_IMG_URL,
                 caption=_["stream_1"].format(config.SUPPORT_CHAT, title[:23], duration_min, user_name),
                 has_spoiler=True,
-                parse_mode="html"
+                parse_mode=enums.ParseMode.HTML
             )
             await inject_premium_markup(original_chat_id, run.id, button)
             
@@ -276,7 +277,7 @@ async def stream(
             run_msg = await app.send_message(
                 chat_id=original_chat_id, 
                 text=_["queue_4"].format(position, title[:27], duration_min, user_name),
-                parse_mode="html"
+                parse_mode=enums.ParseMode.HTML
             )
             await inject_premium_markup(original_chat_id, run_msg.id, button)
         else:
@@ -295,7 +296,7 @@ async def stream(
                 photo=config.TELEGRAM_VIDEO_URL if video else config.TELEGRAM_AUDIO_URL,
                 caption=_["stream_1"].format(link, title[:23], duration_min, user_name),
                 has_spoiler=True,
-                parse_mode="html"
+                parse_mode=enums.ParseMode.HTML
             )
             await inject_premium_markup(original_chat_id, run.id, button)
             
@@ -318,7 +319,7 @@ async def stream(
             run_msg = await app.send_message(
                 chat_id=original_chat_id, 
                 text=_["queue_4"].format(position, title[:27], duration_min, user_name),
-                parse_mode="html"
+                parse_mode=enums.ParseMode.HTML
             )
             await inject_premium_markup(original_chat_id, run_msg.id, button)
         else:
@@ -339,7 +340,7 @@ async def stream(
                 photo=img,
                 caption=_["stream_1"].format(f"https://t.me/{app.username}?start=info_{vidid}", title[:23], duration_min, user_name),
                 has_spoiler=True,
-                parse_mode="html"
+                parse_mode=enums.ParseMode.HTML
             )
             await inject_premium_markup(original_chat_id, run.id, button)
             
@@ -358,7 +359,7 @@ async def stream(
             
             await mystic.edit_text(
                 text=_["queue_4"].format(position, title[:27], duration_min, user_name),
-                parse_mode="html"
+                parse_mode=enums.ParseMode.HTML
             )
             await inject_premium_markup(original_chat_id, mystic.id, button)
         else:
@@ -375,7 +376,7 @@ async def stream(
                 photo=config.STREAM_IMG_URL,
                 caption=_["stream_2"].format(user_name),
                 has_spoiler=True,
-                parse_mode="html"
+                parse_mode=enums.ParseMode.HTML
             )
             await inject_premium_markup(original_chat_id, run.id, button)
             

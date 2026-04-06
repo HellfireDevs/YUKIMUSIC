@@ -1,25 +1,9 @@
-# Virtual Environment
-venv/
-env/
-
-# Environment Variables
-.env
-
-# Media Files (Music/Video cache)
-*.mp3
-*.mp4
-*.m4a
-*.webm
-downloads/
-
-# Python & System Cache
 __pycache__/
-*.pyc
-.DS_Store
-
-# Bot Sessions (Bohot zaroori hai ignore karna)
+venv/
+.env
+database/
+downloads/
+cache/
 *.session
 *.session-journal
-
-# Ignore downloaded thumbnails but KEEP assets folder
-database/photos/
+log.txt
