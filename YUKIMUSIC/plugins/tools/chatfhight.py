@@ -11,15 +11,15 @@ import config
 from YUKIMUSIC import app
 from YUKIMUSIC.misc import mongodb
 
-# 🔥 MONGODB COLLECTION FOR LEADERBOARD 🔥
+# 
 game_db = mongodb["wordgame_leaderboard"]
 
-# --- GLOBAL TRACKERS ---
+# --- GLOBAL TRACKERS 
 last_message_time = {}
 active_games = {}
 INACTIVITY_LIMIT = 300  # 5 minutes in seconds
 
-# --- FILE PATHS ---
+# --- FILE PATHS 
 TEMPLATE_PATH = "YUKIMUSIC/assets/template.jpg"
 FONT_PATH = "YUKIMUSIC/assets/arial.ttf"
 
